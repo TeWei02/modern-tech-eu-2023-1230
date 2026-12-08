@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027-01-20 機械法規切換｜摩登科技 Modern Tech</title>
+<meta name="description" content="Regulation (EU) 2023/1230 將於 2027-01-20 全面適用並取代機械指令 2006/42/EC。免費下載示範差距分析報告。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="摩登科技 Modern Tech">
+<meta property="og:title" content="2027-01-20 機械法規切換｜你的技術文件準備好了嗎">
+<meta property="og:description" content="Regulation (EU) 2023/1230 於 2027-01-20 全面適用，同日廢止 2006/42/EC。出口歐盟的機械製造商，技術文件、風險評估、數位說明書、DoC 都要改。免費索取示範差距分析報告。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027-01-20 機械法規切換｜你的技術文件準備好了嗎">
+<meta name="twitter:description" content="Regulation (EU) 2023/1230 於 2027-01-20 全面適用，同日廢止 2006/42/EC。免費索取示範差距分析報告。">
+<meta name="theme-color" content="#0A0C10">
+<style>
+  :root{
+    --bg:#0A0C10;
+    --bg-2:#0F131A;
+    --line:rgba(255,255,255,.08);
+    --txt:#E8ECF4;
+    --txt-dim:#93A0B8;
+    --blue:#6D8BFF;
+    --mint:#3FE0C8;
+    --warn:#FFB86B;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro TC","PingFang TC","Helvetica Neue",Helvetica,Arial,sans-serif;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .glow{
+    position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(600px 420px at 15% -5%, rgba(109,139,255,.20), transparent 70%),
+      radial-gradient(560px 400px at 88% 8%, rgba(63,224,200,.14), transparent 70%);
+  }
+  .wrap{position:relative;z-index:1;max-width:960px;margin:0 auto;padding:0 28px}
+  header{padding:34px 0 0}
+  .brand{display:flex;align-items:center;gap:10px;font-size:14px;letter-spacing:.16em;color:var(--txt-dim);text-transform:uppercase}
+  .mark{width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--blue),var(--mint))}
+  .hero{padding:76px 0 64px}
+  .kicker{display:inline-block;font-size:13px;letter-spacing:.12em;color:var(--mint);border:1px solid rgba(63,224,200,.35);border-radius:999px;padding:6px 14px;margin-bottom:26px}
+  h1{font-size:clamp(30px,5.2vw,50px);line-height:1.24;letter-spacing:-.02em;font-weight:700}
+  h1 em{font-style:normal;background:linear-gradient(100deg,var(--blue),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{margin-top:22px;font-size:17px;color:var(--txt-dim);max-width:640px}
+  .count{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
+  .cell{min-width:106px;border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.02)}
+  .cell b{display:block;font-size:30px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .cell span{font-size:12px;color:var(--txt-dim);letter-spacing:.1em}
+  .cell.accent b{color:var(--mint)}
+  section{padding:60px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(21px,3vw,28px);letter-spacing:-.01em;margin-bottom:10px}
+  .lead{color:var(--txt-dim);margin-bottom:34px;max-width:660px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+  .card{border:1px solid var(--line);border-radius:16px;padding:24px;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01))}
+  .card h3{font-size:16px;margin-bottom:8px}
+  .card p{font-size:14px;color:var(--txt-dim)}
+  .tag{display:inline-block;font-size:11px;letter-spacing:.12em;padding:3px 9px;border-radius:6px;margin-bottom:12px;background:rgba(109,139,255,.16);color:var(--blue)}
+  .tag.mint{background:rgba(63,224,200,.14);color:var(--mint)}
+  .tag.warn{background:rgba(255,184,107,.14);color:var(--warn)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.1em;color:var(--txt-dim);font-weight:600;text-transform:uppercase}
+  td.price{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mint)}
+  .cta{border:1px solid rgba(109,139,255,.35);border-radius:20px;padding:40px 34px;background:radial-gradient(500px 260px at 20% 0%,rgba(109,139,255,.16),transparent 70%)}
+  .btn{display:inline-block;margin-top:24px;padding:15px 30px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;color:#080A0E;background:linear-gradient(100deg,var(--blue),var(--mint))}
+  .btn:hover{filter:brightness(1.08)}
+  .fine{font-size:13px;color:var(--txt-dim);margin-top:18px}
+  .disc{border-left:2px solid var(--warn);padding-left:18px;color:var(--txt-dim);font-size:13.5px}
+  footer{padding:44px 0 60px;border-top:1px solid var(--line);font-size:13px;color:var(--txt-dim)}
+  footer a{color:var(--txt);text-decoration:none;border-bottom:1px solid var(--line)}
+  .num{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="wrap">
+
+  <header><div class="brand"><span class="mark"></span>摩登科技 Modern Tech</div></header>
+
+  <div class="hero">
+    <div class="kicker">Regulation (EU) 2023/1230</div>
+    <h1>2027 年 1 月 20 日，<br>機械指令 <em>2006/42/EC</em> 正式退場。</h1>
+    <p class="sub">同日全面適用的是機械法規 (EU) 2023/1230。技術文件、風險評估、數位說明書、符合性聲明的引用依據，全部要換一次。沒換，貨到歐盟港口就是進不去。</p>
+
+    <div class="count">
+      <div class="cell accent"><b id="d">--</b><span>DAYS LEFT</span></div>
+      <div class="cell"><b>Part A</b><span>強制公告機構</span></div>
+      <div class="cell"><b>Part B</b><span>可自我聲明</span></div>
+      <div class="cell"><b>2027-12-11</b><span>CRA 接續適用</span></div>
+    </div>
+  </div>
+
+  <section>
+    <h2>沒做，會發生三件事</h2>
+    <p class="lead">不是「文件不漂亮」的問題，是能不能賣的問題。</p>
+    <div class="grid">
+      <div class="card">
+        <div class="tag warn">丟客戶</div>
+        <h3>歐盟進口商不敢收</h3>
+        <p>2027-01-20 之後首次投放市場的機型，DoC 必須改引新法規。文件沒換，進口商第一個反應是退回，而不是幫你補。</p>
+      </div>
+      <div class="card">
+        <div class="tag warn">罰錢</div>
+        <h3>CE 依據失效</h3>
+        <p>市場監督機構可要求下架、召回。舊指令時代「有 EN 標準加測試報告就能自我聲明」的經驗，對 Annex I Part A 的六類產品直接失效。</p>
+      </div>
+      <div class="card">
+        <div class="tag warn">出事</div>
+        <h3>風險評估要重做一遍</h3>
+        <p>法規把安全相關軟體、聯網、自學習系統、實質修改全部納入。EN ISO 12100 的結構對不上，整份文件就是無效的。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>你的機型走哪一條路</h2>
+    <p class="lead">先分清楚這件事，後面的錢與時間才不會花錯。</p>
+    <table>
+      <thead><tr><th>情況</th><th>能不能自我聲明</th><th>該做什麼</th></tr></thead>
+      <tbody>
+        <tr><td>落在 Annex I Part A 六類高風險機械</td><td>不行，強制公告機構</td><td>EU 型式檢驗＋品質保證或型式符合，先確認類別歸屬</td></tr>
+        <tr><td>Annex I Part B 或未列名機械</td><td>可以，內部生產控制</td><td>技術文件補齊、風險評估重寫、DoC 改版</td></tr>
+        <tr><td>半成品機械（partly completed machinery）</td><td>不適用 DoC，改組裝說明書</td><td>出具組裝宣言與說明，隨最終機台併入技術文件</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>我們做什麼</h2>
+    <p class="lead">技術文件的差距分析（Gap Review）。不做認證、不代簽、不碰公告機構的活。</p>
+    <div class="grid">
+      <div class="card">
+        <div class="tag">01</div>
+        <h3>分類判定</h3>
+        <p>Part A／Part B／是否須公告機構介入，逐條推演並留下判定依據。</p>
+      </div>
+      <div class="card">
+        <div class="tag mint">02</div>
+        <h3>技術文件盤點</h3>
+        <p>逐項列出缺哪幾件、嚴重度、補件順序，不是給你一份籠統的清單。</p>
+      </div>
+      <div class="card">
+        <div class="tag mint">03</div>
+        <h3>數位說明書檢查</h3>
+        <p>可存取、可列印、可下載、可保存、線上保留期限、紙本安全資訊備援，六項逐一給結論。</p>
+      </div>
+      <div class="card">
+        <div class="tag">04</div>
+        <h3>DoC 改版路徑</h3>
+        <p>給文字骨架與時間切分建議。簽署欄留給你，因為那是製造商的責任。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>費用</h2>
+    <p class="lead">未稅價。簽約付 50%，交付報告付 50%。</p>
+    <table>
+      <thead><tr><th>項目</th><th>交付期</th><th>價格</th></tr></thead>
+      <tbody>
+        <tr><td>單機型 Gap Review</td><td>3 個工作日</td><td class="price num">NT$18,000</td></tr>
+        <tr><td>三機型打包</td><td>5–7 個工作日</td><td class="price num">NT$45,000</td></tr>
+        <tr><td>數位說明書轉換</td><td>2 個工作日（每機型）</td><td class="price num">NT$12,000</td></tr>
+        <tr><td>全套技術文件重建協助</td><td>另議</td><td class="price num">NT$80,000 起</td></tr>
+        <tr><td>加急（5 個工作日內全案交付）</td><td>—</td><td class="price num">+30%</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h2>先看一份真的報告長什麼樣</h2>
+      <p class="lead" style="margin-bottom:0">示範版差距分析報告，11 頁，匿名案例（三軸 CNC 綜合加工中心）。看完你會知道自己的文件缺在哪裡。</p>
+      <a class="btn" href="mailto:tewei.ko38@gmail.com?subject=索取示範報告（機械法規 2023-1230）&body=公司名稱：%0D%0A主要出口機型：%0D%0A是否出口歐盟：%0D%0A想先確認的問題：">來信索取示範報告</a>
+      <p class="fine">寄到 <strong>tewei.ko38@gmail.com</strong>，附上公司名稱與主要機型，24 小時內回覆。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>先講清楚邊界</h2>
+    <p class="disc">本服務為技術文件差距分析，不構成 CE 認證、符合性推定或法律意見。摩登科技非公告機構，不執行歐盟型式檢驗。符合性聲明（DoC）須由製造商自行簽署，本公司不代為簽署。</p>
+  </section>
+
+  <footer>
+    摩登科技 Modern Tech｜台南市永康區<br>
+    柯德瑋　<a href="mailto:tewei.ko38@gmail.com">tewei.ko38@gmail.com</a>　0981-614909
+  </footer>
+
+</div>
+<script>
+  (function(){
+    var target = new Date("2027-01-20T00:00:00+01:00").getTime();
+    var el = document.getElementById("d");
+    function tick(){
+      var diff = target - Date.now();
+      if (diff < 0) { el.textContent = "0"; return; }
+      el.textContent = Math.ceil(diff / 86400000);
+    }
+    tick();
+    setInterval(tick, 60000);
+  })();
+</script>
+</body>
+</html>
