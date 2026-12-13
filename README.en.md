@@ -3,6 +3,12 @@
 <img src="assets/banner.svg" alt="歐盟機械法規切換" width="100%"/>
 
 </div>
+<div align="center">
+
+[![線上試用 Live Demo](https://img.shields.io/badge/線上試用-Live_Demo-0d4f5e?style=for-the-badge&logo=githubpages&logoColor=white)](https://tewei02.github.io/modern-tech-eu-2023-1230/)
+
+</div>
+
 
 # EU Machinery Regulation Transition Page | Modern Tech
 
